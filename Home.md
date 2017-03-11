@@ -18,9 +18,9 @@ Pass it around.
 # Download
 The setgo utility is a Windows executable.
 
-Download: [setgo.exe, version 1.3.1](https://github.com/Corionis/Setgo-Windows/blob/master/setgo.exe).
+Download: [setgo.exe, version 1.3.1](https://github.com/Corionis/Setgo-Windows/blob/master/setgo.exe?raw=true).
 
-Download: [setgo, version 1.3.1, zip archive](https://github.com/Corionis/Setgo-Windows/blob/master/setgo.zip).
+Download: [setgo, version 1.3.1, zip archive](https://github.com/Corionis/Setgo-Windows/blob/master/setgo.zip?raw=true).
 # Installation
 
 Place the downloaded file in the desired directory. If the Zip was downloaded simply unpack the contents to a directory.
