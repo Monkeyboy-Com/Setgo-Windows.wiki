@@ -15,7 +15,12 @@ Because no Windows command begins with a dash “-” each setgo command uses th
 The setgo utility is provided for free and “as is” with no guarantee or warranty expressed or implied. If you break it you own both parts.
 
 Pass it around.
+# Download
+The setgo utility is a Windows executable.
 
+Download: [setgo.exe, version 1.3.1](https://github.com/Corionis/Setgo-Windows/blob/master/setgo.exe).
+
+Download: [setgo, version 1.3.1, zip archive](https://github.com/Corionis/Setgo-Windows/blob/master/setgo.zip).
 # Installation
 
 Place the downloaded file in the desired directory. If the Zip was downloaded simply unpack the contents to a directory.
