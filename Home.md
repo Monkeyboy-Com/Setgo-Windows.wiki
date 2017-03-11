@@ -30,17 +30,18 @@ PATH=%SETGO%;…
 
 There is no Windows installation, short-cut, or configuration procedure. The setgo utility is just a simple command-line tool.
 
-# Examples
+## Examples
 
-setgo .          -- Create new go command for current directory.
-setgo work       -- Create new g" command named -work.
-setgo -f         -- find all go commands with the current directory.
-setgo -f work    -- find all go commands contain 'work'.
-setgo -d work    -- delete existing go command -work.
-setgo -e .       -- edit the go command for the current directory.
--work            -- change to the work location.
+    setgo .          -- Create new go command for current directory.
+    setgo work       -- Create new g" command named -work.
+    setgo -f         -- find all go commands with the current directory.
+    setgo -f work    -- find all go commands contain 'work'.
+    setgo -d work    -- delete existing go command -work.
+    setgo -e .       -- edit the go command for the current directory.
+    -work            -- change to the work location.
 
 # Usage
+setgo - Quick directory change helper
 
 For complete usage information, run:
 
