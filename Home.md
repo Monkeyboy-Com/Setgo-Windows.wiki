@@ -1,8 +1,8 @@
-Corionis “setgo” is a command-line utility that allows the user to change the current directory using a short easy-to-remember name. Each “go” command is prefixed with a dash “-” so all “go” commands are unique and do not conflict with existing commands.
+Monkeyboy-Com “setgo” is a command-line utility that allows the user to change the current directory using a short easy-to-remember name. Each “go” command is prefixed with a dash “-” so all “go” commands are unique and do not conflict with existing commands.
 
 “setgo” creates and maintains any number of “go” commands for each user on a supported operating system. This allows each user to have “go” commands that meet their individual needs.
 
-This implementation of Setgo is a 32-bit program written for the Windows operating system. The original version of setgo was written in 1991 and the shell script has been ported to a wide variety of UNIX-based operating systems including Solaris, HP-UX, IBM AIX, Redhat, Fedora, Ubuntu, CentOS, and Debian. See: [Setgo-Linux](https://github.com/Corionis/Setgo-Linux).
+This implementation of Setgo is a 32-bit program written for the Windows operating system. The original version of setgo was written in 1991 and the shell script has been ported to a wide variety of UNIX-based operating systems including Solaris, HP-UX, IBM AIX, Redhat, Fedora, Ubuntu, CentOS, and Debian. See: [Setgo-Linux](https://github.com/Monkeyboy-Com/Setgo-Linux).
 
 # How setgo Works
 
@@ -18,9 +18,9 @@ Pass it around.
 # Download
 The setgo utility is a Windows executable.
 
-Download: [setgo.exe, version 1.3.1](https://github.com/Corionis/Setgo-Windows/blob/master/setgo.exe?raw=true).
+Download: [setgo.exe, version 1.3.1](https://github.com/Monkeyboy-Com/Setgo-Windows/blob/master/setgo.exe?raw=true).
 
-Download: [setgo, version 1.3.1, zip archive](https://github.com/Corionis/Setgo-Windows/blob/master/setgo.zip?raw=true).
+Download: [setgo, version 1.3.1, zip archive](https://github.com/Monkeyboy-Com/Setgo-Windows/blob/master/setgo.zip?raw=true).
 # Installation
 
 Place the downloaded file in the desired directory. If the Zip was downloaded simply unpack the contents to a directory.
